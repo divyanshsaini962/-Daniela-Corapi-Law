@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+
+  --color-brand-navy: #0B1220;
+  --color-brand-navy-dark: #060A13;
+  --color-brand-navy-light: #162238;
+  --color-brand-gold: #C8AA64;
+  --color-brand-gold-dark: #A68A48;
+  --color-brand-gold-light: #DFC794;
+  --color-brand-cream: #F0EAD8;
+  --color-brand-cream-dark: #D4CDBC;
+  --color-brand-gray: #7A7268;
+  --color-brand-gray-light: #9B938A;
+  --color-brand-charcoal: #121824;
+}
+
+/* Custom scrollbar to match the luxury dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0B1220;
+}
+::-webkit-scrollbar-thumb {
+  background: #C8AA64;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #DFC794;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #0B1220;
+  color: #7A7268;
+}

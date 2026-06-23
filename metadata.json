@@ -1,0 +1,6 @@
+{
+  "name": "Daniela Corapi Law",
+  "description": "Boutique law, mediation, and arbitration firm website based in Toronto, Ontario, Canada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
